@@ -20,6 +20,10 @@ h2{font-size:1.25rem;line-height:1.3;margin:2.4rem 0 .6rem}
 p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin-bottom:.45rem}
 a{color:var(--link)}a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 .soft{color:var(--soft)}
+table{border-collapse:collapse;width:100%;margin:0 0 1rem;font-size:1rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:.65rem .75rem .65rem 0;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:600;font-size:.9rem}td:first-child{font-weight:600;width:34%}td:last-child{width:26%;padding-right:0}
+@media(max-width:34rem){thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}td,td:first-child,td:last-child{display:block;width:auto;border:0;padding:0}td:last-child{color:var(--soft)}}
 footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.25rem;color:var(--soft);font-size:.95rem}
 </style>
 </head>
@@ -40,10 +44,12 @@ footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.25rem;colo
 <h2>Why it asks to read your Gmail</h2>
 <p>Bank alerts and statements arrive by email, so FinYogi asks Google for permission to read your Gmail. It searches only for emails from banks, card companies, fund houses, insurers and bill payment services. It can’t send, change or delete an email, and it can’t move money.</p>
 <p>You can disconnect Gmail or delete your account in the app at any time. The <a href="privacy.html">privacy policy</a> says what is read, what is kept and who can see it.</p>
+<h2>What it checks beyond your emails</h2>
+<p>Fund prices, exchange rates and interest rates change after a bank’s email is sent. FinYogi looks these up regularly, so that your figures stay current. <a href="checks.html">See what we check, where and how often</a>.</p>
 <h2>Who can use it</h2>
 <p>FinYogi is in a small private beta, by invitation. Its figures are estimates based on your emails. They are not financial advice, and your bank’s own records always come first.</p>
 
-<footer><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:finyogi.app@gmail.com">finyogi.app@gmail.com</a></footer>
+<footer><a href="index.html">Home</a> · <a href="checks.html">What we check</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:finyogi.app@gmail.com">finyogi.app@gmail.com</a></footer>
 </main>
 </body>
 </html>

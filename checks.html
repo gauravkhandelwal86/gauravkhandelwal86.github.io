@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What FinYogi checks beyond your emails</title>
+<meta name="description" content="The prices and rates that FinYogi looks up, where they come from, how often, and what changed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201024%201024%22%20role%3D%22img%22%20aria-label%3D%22FinYogi%20logo%22%3E%3Crect%20width%3D%221024%22%20height%3D%221024%22%20rx%3D%22230%22%20fill%3D%22%23161E4A%22/%3E%3Cg%20transform%3D%22translate%284%20-22%29%22%20fill%3D%22none%22%20stroke-width%3D%2285%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M206%20712C262%20800%20464%20796%20526%20706C588%20616%20672%20404%20808.5%20276.5M614%20276.5H808.5V471%22%20stroke%3D%22%2300E6C8%22/%3E%3Cpath%20d%3D%22M206%20712L366%20498L526%20707%22%20stroke%3D%22%23FFA000%22/%3E%3Ccircle%20cx%3D%22366%22%20cy%3D%22368%22%20r%3D%2264%22%20fill%3D%22%23FFC043%22/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#161E4A;--soft:#4d5578;--line:#dfe2ee;--link:#00705f}
+@media(prefers-color-scheme:dark){:root{--bg:#10163a;--ink:#f3f4fb;--soft:#b9c1e6;--line:#2c3568;--link:#00E6C8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 2rem}
+header{display:flex;align-items:center;gap:.9rem;margin-bottom:2.5rem}
+header svg{width:3.5rem;height:3.5rem;flex:none}
+header a{color:inherit;text-decoration:none;font-weight:700;font-size:1.35rem}
+h1{font-size:2rem;line-height:1.2;margin:0 0 1rem;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.3;margin:2.4rem 0 .6rem}
+p,ul{margin:0 0 1rem}ul{padding-left:1.25rem}li{margin-bottom:.45rem}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.soft{color:var(--soft)}
+table{border-collapse:collapse;width:100%;margin:0 0 1rem;font-size:1rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:.65rem .75rem .65rem 0;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:600;font-size:.9rem}td:first-child{font-weight:600;width:34%}td:last-child{width:26%;padding-right:0}
+@media(max-width:34rem){thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}tr{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}td,td:first-child,td:last-child{display:block;width:auto;border:0;padding:0}td:last-child{color:var(--soft)}}
+footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.25rem;color:var(--soft);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header><svg viewBox="0 0 1024 1024" role="img" aria-label="FinYogi logo"><rect width="1024" height="1024" rx="230" fill="#161E4A"/><g transform="translate(4 -22)" fill="none" stroke-width="85" stroke-linecap="round" stroke-linejoin="round"><path d="M206 712C262 800 464 796 526 706C588 616 672 404 808.5 276.5M614 276.5H808.5V471" stroke="#00E6C8"/><path d="M206 712L366 498L526 707" stroke="#FFA000"/><circle cx="366" cy="368" r="64" fill="#FFC043"/></g></svg><a href="index.html">FinYogi</a></header>
+<h1>What FinYogi checks beyond your emails</h1><p class="soft">As of 28 December 2026</p><p>Most of what you see in FinYogi comes from your own emails. Some things change without an email, so we look them up. The dates below are from the day this page was written. The checks go on after it.</p><h2>Checked by the app</h2><table><thead><tr><th>What</th><th>Source</th><th>How often, and last checked</th></tr></thead><tbody><tr><td>Mutual fund prices</td><td>Official daily prices from <a href="https://www.amfiindia.com">AMFI</a>, through <a href="https://github.com/captn3m0/historical-mf-data">a public copy</a></td><td>Every market day<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>NPS prices</td><td>Data compilation by <a href="https://npsnav.in">npsnav.in</a></td><td>Every market day<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>US shares and funds</td><td>Closing prices from <a href="https://twelvedata.com">Twelve Data</a></td><td>Every market day<br>Last checked 27&nbsp;Dec&nbsp;2026</td></tr><tr><td>US dollar rate</td><td>Central banks’ rates, through <a href="https://frankfurter.dev">Frankfurter</a></td><td>Several times a day<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>Other currencies</td><td><a href="https://github.com/fawazahmed0/exchange-api">A public list of exchange rates</a></td><td>Daily<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>Gold and silver</td><td>The world price in rupees from <a href="https://github.com/fawazahmed0/exchange-api">the same list</a>, plus India’s import duty</td><td>Daily<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>Savings account rates</td><td>The pages of <a href="https://www.icici.bank.in/personal-banking/accounts/savings-account/interest-rates">ICICI Bank</a>, <a href="https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/interest-rate">IDFC FIRST Bank</a>, <a href="https://www.kotak.bank.in/en/rates/interest-rates.html">Kotak</a> and <a href="https://www.sc.bank.in/deposits/interest-rates/">Standard Chartered</a></td><td>Monthly<br>Last checked 25&nbsp;Dec&nbsp;2026</td></tr><tr><td>PPF interest rate</td><td><a href="https://indianbank.bank.in/departments/interest-rates-for-small-savings-schemes/">Indian Bank’s page</a> of the rates that the government sets each quarter</td><td>Monthly<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr><tr><td>Credit card pages</td><td>The pages of <a href="https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card">ICICI Sapphiro</a>, <a href="https://www.idfcfirst.bank.in/credit-card/wealth">IDFC FIRST Wealth</a> and <a href="https://www.scapia.cards/">Scapia</a>. If figures on a page change, the card’s page in the app says so</td><td>Monthly<br>Last checked 28&nbsp;Dec&nbsp;2026</td></tr></tbody></table><h2>Checked by us</h2><p>The app can’t read these reliably yet, so we look them up and update it.</p><table><thead><tr><th>What</th><th>Source</th><th>How often, and last checked</th></tr></thead><tbody><tr><td>EPF interest rate</td><td>The rate that <a href="https://www.epfindia.gov.in">EPFO</a> declares for each year</td><td>Monthly<br>Last checked 23&nbsp;Dec&nbsp;2026</td></tr><tr><td>Inflation</td><td>The consumer price index of <a href="https://www.mospi.gov.in">the statistics ministry</a></td><td>Monthly<br>Figures of 14&nbsp;Dec&nbsp;2026</td></tr><tr><td>Savings account rates</td><td><a href="https://www.hdfc.bank.in/savings-account/savings-interest-rate">HDFC Bank’s page</a>. For SBI, news reports, and for Axis Bank, comparison websites, because we can’t read their own pages automatically</td><td>Monthly<br>Last checked 25&nbsp;Dec&nbsp;2026</td></tr></tbody></table>
+<h2>What changed</h2>
+<ul>
+<li><strong>14 December 2026, inflation:</strong> prices in November were 6.2% higher than a year before. This figure is provisional.</li>
+<li><strong>4 October 2026, IDFC FIRST Bank savings:</strong> 6% on the part of a balance above ₹25 lakh. Before, it was 6.25%, and 5% above ₹5 crore.</li>
+<li><strong>1 September 2026, IDFC FIRST Bank savings:</strong> 2.5% on the first ₹3 lakh, 7% from ₹3 lakh to ₹25 lakh, 6.25% from there to ₹5 crore, and 5% above.</li>
+</ul>
+<p><strong>Not changed at our last check:</strong> PPF at 7.1%, set until 31 December 2026. EPF at 8.25%, the rate for 2025-26. Savings accounts at ICICI Bank, HDFC Bank, Kotak, SBI and Axis Bank at 2.5%.</p>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Your details stay out of it.</strong> These checks never say who you are or who holds an investment.</li>
+<li><strong>If a source can’t be read,</strong> FinYogi keeps the last figure it has and tries again. A change can therefore show late.</li>
+<li><strong>A new bank or PPF rate</strong> counts only once the app has seen it twice, a day apart.</li>
+<li><strong>Indian shares</strong> are valued from your monthly statements.</li>
+<li><strong>Not every feature is on for everyone</strong> during the private beta.</li>
+<li><strong>These are estimates,</strong> not financial advice. Your bank, card company or fund house has the final word. The sources above don’t endorse FinYogi.</li>
+</ul>
+<footer><a href="index.html">Home</a> · <a href="checks.html">What we check</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:finyogi.app@gmail.com">finyogi.app@gmail.com</a></footer>
+</main>
+</body>
+</html>
